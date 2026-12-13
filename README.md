@@ -1,8 +1,10 @@
 # Quiet Tide — Pump.fun 6h Free Paper Replay
 
-![make.fun](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750.svg)
-![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/toirant/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750-repo/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/toirant/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750-repo/reward.svg)
+[![make.fun · u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/toirant/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750-repo/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/toirant/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750-repo/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
+
+Entry for the make.fun bounty [u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750).
 
 A deterministic paper-trading bot for make.fun's `pumpfun-replay` template
 (`pumpfun-forward-6h`, ranked by net PnL). Paper money only; no real funds
